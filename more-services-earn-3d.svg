@@ -1,0 +1,25 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="coin" x1="56" y1="37" x2="145" y2="148" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FEF9C3"/>
+      <stop offset="0.45" stop-color="#FACC15"/>
+      <stop offset="1" stop-color="#CA8A04"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="65" y1="76" x2="137" y2="156" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BBF7D0"/>
+      <stop offset="0.48" stop-color="#16A34A"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <filter id="shadow" x="26" y="28" width="151" height="151" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="8" dy="14" stdDeviation="12" flood-color="#047857" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <ellipse cx="101" cy="160" rx="52" ry="12" fill="#064E3B" fill-opacity="0.12"/>
+  <g filter="url(#shadow)">
+    <circle cx="113" cy="75" r="38" fill="url(#coin)"/>
+    <path d="M113 52V98M101 63H120C126 63 129 66 129 71C129 76 125 79 118 79H107C101 79 98 82 98 87C98 93 103 96 111 96H128" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <path d="M75 82C84 91 110 91 119 82L129 102C144 113 153 134 144 150C136 165 64 165 56 150C47 134 56 113 71 102L75 82Z" fill="url(#bag)"/>
+    <path d="M78 81C89 88 104 88 116 81" stroke="white" stroke-opacity="0.65" stroke-width="7" stroke-linecap="round"/>
+    <path d="M93 115V143M82 127H105C112 127 116 130 116 135C116 141 111 144 103 144H89" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

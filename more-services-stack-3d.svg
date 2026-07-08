@@ -1,0 +1,27 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="top" x1="54" y1="38" x2="151" y2="139" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0F2FE"/>
+      <stop offset="0.52" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="green" x1="47" y1="60" x2="153" y2="159" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCFCE7"/>
+      <stop offset="0.46" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <filter id="shadow" x="26" y="32" width="151" height="139" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="8" dy="13" stdDeviation="12" flood-color="#075985" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <ellipse cx="101" cy="158" rx="54" ry="12" fill="#0F172A" fill-opacity="0.1"/>
+  <g filter="url(#shadow)">
+    <rect x="49" y="45" width="92" height="55" rx="18" fill="url(#top)"/>
+    <rect x="60" y="58" width="45" height="8" rx="4" fill="white" fill-opacity="0.72"/>
+    <rect x="60" y="73" width="63" height="8" rx="4" fill="white" fill-opacity="0.46"/>
+    <rect x="58" y="78" width="92" height="55" rx="18" fill="#0EA5E9" fill-opacity="0.42"/>
+    <rect x="49" y="91" width="104" height="62" rx="20" fill="url(#green)"/>
+    <rect x="63" y="108" width="37" height="8" rx="4" fill="white" fill-opacity="0.78"/>
+    <rect x="63" y="124" width="65" height="8" rx="4" fill="white" fill-opacity="0.5"/>
+  </g>
+</svg>

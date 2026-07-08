@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Center | GetViral Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .help-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .help-card {
+            background: #fff;
+            border: 1px solid #eee;
+            padding: 25px;
+            border-radius: 12px;
+            transition: 0.3s;
+            text-decoration: none;
+            color: inherit;
+        }
+        .help-card:hover {
+            border-color: var(--primary-color);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html"><img src="getviral-shop-logo.png" alt="GetViral Shop"></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="reseller.html">Reseller</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 60px 20px;">
+        <h1 style="text-align: center;">Step-by-step GetViral guides</h1>
+        <p style="text-align: center; color: #666;">Learn how to place orders, top up reseller wallet, and more.</p>
+
+        <div class="help-grid">
+            <a href="#" class="help-card">
+                <h3>Place an order</h3>
+                <p>Choose a service, enter the correct public link, confirm quantity, then pay.</p>
+                <span style="color: var(--primary-color);">View guide →</span>
+            </a>
+            <a href="#" class="help-card">
+                <h3>Track an order</h3>
+                <p>Use your order reference to check the latest delivery status.</p>
+                <span style="color: var(--primary-color);">View guide →</span>
+            </a>
+            <a href="#" class="help-card">
+                <h3>Reseller signup</h3>
+                <p>Pay for reseller access, then complete the account profile after payment.</p>
+                <span style="color: var(--primary-color);">View guide →</span>
+            </a>
+            <a href="#" class="help-card">
+                <h3>Reseller API</h3>
+                <p>Create one API key, list services, check wallet, and create orders.</p>
+                <span style="color: var(--primary-color);">View guide →</span>
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 GetViral Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
